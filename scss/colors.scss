@@ -10,17 +10,23 @@
   --bg-2-color: #dedede;
 
 
-  --bs-link-color: var(--link-color);
-  --bs-link-hover-color: var(--link-2-color);
-
   /* footer */
   --footer-bg: #b3b3b3;
 
   /* last footer */
-  --footer-bg-2: rgba(48,48,48, 0.7);
+  --footer-2-bg: rgba(48,48,48, 0.7);
 
   --link-color: black;
   --link-2-color: var(--link-color);
+
+  /* defaults */
+  --header-menu-hover-bg: var(--header-bg);
+  --header-menu-hover-scrolled-bg: var(--header-scrolled-bg);
+
+  /* only bootstrap 5 */
+  --bs-link-color: var(--link-color);
+  --bs-link-hover-color: var(--link-2-color);
+
 }
 
 
@@ -91,5 +97,5 @@ a:hover {
 
 }
 .site-footer__bottom {
-  background-color: var(--footer-bg-2, var(--footer-bg));
+  background-color: var(--footer-2-bg, var(--footer-bg));
 }
