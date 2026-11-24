@@ -4,5 +4,5 @@
 
   git remote set-url  --add     --push origin git@github.com:wasya-co/cityad_drupal_theme.git
 
-  git tag -a v0.1.4 -m "Release v0.1.4"
-  git push origin v0.1.4
+  git tag -a v0.1.5 -m "Release v0.1.5"
+  git push origin v0.1.5
