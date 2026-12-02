@@ -15,6 +15,11 @@ colors_irowor:
     component:
       css/colors-irowor.css: {}
 
+colors_wasyaco:
+  css:
+    component:
+      css/colors-wasyaco.css: {}
+
 custom_mavericks:
   css:
     component:

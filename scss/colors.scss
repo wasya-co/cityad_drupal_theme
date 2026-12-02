@@ -9,7 +9,7 @@
   --bg-color: white;
   --bg-2-color: #dedede;
 
-
+  --emphasis-color: #1ac4c0; /* primary color?! */
   /* footer */
   --footer-bg: #b3b3b3;
 
@@ -17,7 +17,7 @@
   --footer-2-bg: rgba(48,48,48, 0.7);
 
   --link-color: black;
-  --link-2-color: var(--link-color);
+  --link-2-color: var(--link-color); /* hover, ... */
 
   /* defaults */
   --header-menu-hover-bg: var(--header-bg);
@@ -80,6 +80,18 @@ a {
 }
 a:hover {
   color: var(--link-2-color);
+}
+
+/* fields */
+
+.field--name-field-tagline {
+  color: var(--emphasis-color);
+}
+
+.field--name-field-subtitle {
+  em {
+    color: var(--emphasis-color);
+  }
 }
 
 /* footer */
