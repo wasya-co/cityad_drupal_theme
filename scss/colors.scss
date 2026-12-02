@@ -1,32 +1,61 @@
 
 :root {
+  --bg-color: white;
+  --bg-more-color: #dedede;
 
-  --header-link-color: white;
-  --header-scrolled-link-color: black;
+  --bg-lod-color: #0c5957;
+  --text-lod-color: #eee;
+
+  --emphasis-color: #1ac4c0; /* primary color?! */
+  --emphasis-less-color: #3f8b8a;
+
+  /* footer */
+  --footer-bg: #b3b3b3;
+  /* last footer */
+  --footer-2-bg: rgba(48,48,48, 0.7);
+
   --header-bg: transparent;
   --header-scrolled-bg: white;
 
-  --bg-color: white;
-  --bg-2-color: #dedede;
-
-  --emphasis-color: #1ac4c0; /* primary color?! */
-  /* footer */
-  --footer-bg: #b3b3b3;
-
-  /* last footer */
-  --footer-2-bg: rgba(48,48,48, 0.7);
+  --header-link-color: white;
+  --header-scrolled-link-color: black;
 
   --link-color: black;
   --link-2-color: var(--link-color); /* hover, ... */
 
+  --text-color: black;
+  --text-less-color: #666;
+  --text-lesser-color: #ccc;
+  --text-more-color: var(--emphasis-less-color);
+  --text-morere-color: var(--emphasis-color);
+}
+
+.lod {
+  background-color: var(--bg-lod-color);
+  color: var(--text-lod-color);
+
+  .field--name-field-subtitle,
+  .field--name-body {
+    color: var(--text-lod-color);
+  }
+}
+
+:root {
   /* defaults */
   --header-menu-hover-bg: var(--header-bg);
   --header-menu-hover-scrolled-bg: var(--header-scrolled-bg);
 
+  /* aliases */
+  --bg-2-color: var(--bg-more-color);
+
+  --emphasis-2-color: var(--emphasis-less-color);
+
+  --text-2-color: var(--text-less-color);
+  --text-3-color: var(--text-lesser-color);
+
   /* only bootstrap 5 */
   --bs-link-color: var(--link-color);
   --bs-link-hover-color: var(--link-2-color);
-
 }
 
 
@@ -36,7 +65,7 @@ body {
 
 .Card,
 .node--view-mode-teaser {
-  background: var(--bg-2-color, white);
+  background: var(--bg-more-color);
   border: 1px solid var(--text-color, gray);
 }
 
