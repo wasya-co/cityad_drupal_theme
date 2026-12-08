@@ -3,11 +3,15 @@
   --bg-color: white;
   --bg-more-color: #dedede;
 
-  --bg-lod-color: #0c5957;
-  --text-lod-color: #eee;
+  --bg-lod-color: #262626;
+  --bg-more-lod-color: #404040;
+  --bg-more2-lod-color: rgba(0,0,0, 0.5);
 
-  --emphasis-color: #1ac4c0; /* primary color?! */
+  --text-lod-color: #ccc;
+
+  --emphasis-color: #009900; /* primary color?! */
   --emphasis-less-color: #3f8b8a;
+  --emphasis-lod-color: #ffbf80;
 
   /* footer */
   --footer-bg: #b3b3b3;
@@ -20,7 +24,7 @@
   --header-link-color: white;
   --header-scrolled-link-color: black;
 
-  --link-color: black;
+  --link-color: #009900;
   --link-2-color: var(--link-color); /* hover, ... */
 
   --text-color: black;
@@ -28,16 +32,6 @@
   --text-lesser-color: #ccc;
   --text-more-color: var(--emphasis-less-color);
   --text-morere-color: var(--emphasis-color);
-}
-
-.lod {
-  background-color: var(--bg-lod-color);
-  color: var(--text-lod-color);
-
-  .field--name-field-subtitle,
-  .field--name-body {
-    color: var(--text-lod-color);
-  }
 }
 
 :root {
@@ -58,6 +52,33 @@
   --bs-link-hover-color: var(--link-2-color);
 }
 
+
+.lod,
+html.dark {
+  --bg-color: var(--bg-lod-color);
+  --bg-more-color: var(--bg-more-lod-color);
+
+  --emphasis-color: var(--emphasis-lod-color);
+
+  --footer-bg: var(--bg-more-lod-color);
+  --footer-2-bg: var(--bg-more2-lod-color);
+
+  --text-color: var(--text-lod-color);
+
+
+  background-color: var(--bg-lod-color);
+  color: var(--text-lod-color);
+
+  // .field--name-field-subtitle,
+  // .field--name-body {
+  //   color: var(--text-lod-color);
+  // }
+
+  body {
+    color: var(--text-lod-color);
+  }
+
+}
 
 body {
   background: var(--bg-color);
